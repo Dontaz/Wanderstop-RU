@@ -15,6 +15,9 @@
         'themeVariables': {
             'pie1': '#932C0D',
             'pie2': '#ED7B35',
+            'pieSectionTextColor': '#FCE4BE'
+            'pieLegendTextColor': '#FCE4BE'
+            'pieTitleTextColor': '#FCE4BE'
             'pieTitleTextSize': '20px',
             'pieSectionTextSize': '14px',
             'pieLegendTextSize': '14px',
